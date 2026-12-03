@@ -5,8 +5,8 @@
 class TakoRunner < Formula
   desc "Customer-managed Takonaut Project Agent Runner powered by Pi"
   homepage "https://github.com/TakonautHQ/tako-runner"
-  url "https://github.com/TakonautHQ/tako-runner/releases/download/v0.13.0/tako-runner-0.13.0.tgz"
-  sha256 "b97b6f0c26071002a8315df4a2a0bb4f07ab945c375d4cb5112ae29919d6d851"
+  url "https://github.com/TakonautHQ/tako-runner/releases/download/v0.13.1/tako-runner-0.13.1.tgz"
+  sha256 "ea323eab64e12fcea79930765209c93f98d4fd4c97db61297b7801772b0d8cf5"
   license "Apache-2.0"
 
   depends_on "bun"
